@@ -1,0 +1,99 @@
+/* ===== AUTH CONTAINER ===== */
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #020617, #020617, #020617);
+    padding: 20px;
+    height: 100vh;
+}
+
+/* ===== AUTH BOX ===== */
+.auth-box {
+    width: 100%;
+    max-width: 400px;
+    background: #020617;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    margin: auto;
+    padding: 28px 24px;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.08);
+}
+
+/* ===== TITLE ===== */
+.auth-box h2 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+/* ===== INPUT GROUP ===== */
+.auth-box input {
+    width: 90%;
+    padding: 10px 12px;
+    margin-bottom: 14px;
+    border-radius: 8px;
+    border: 1px solid #1e293b;
+    background: #020617;
+    color: #e2e8f0;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.auth-box input::placeholder {
+    color: #64748b;
+}
+
+.auth-box input:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 5px rgba(56, 189, 248, 0.4);
+}
+
+/* ===== BUTTON ===== */
+.auth-box button {
+    width: 96.5%;
+    padding: 10px;
+    background: #0ea5e9;
+    color: #020617;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.auth-box button:hover {
+    background: #38bdf8;
+}
+
+/* ===== LINK TEXT ===== */
+.auth-switch {
+    text-align: center;
+    margin-top: 12px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.auth-switch span {
+    color: #38bdf8;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.auth-switch span:hover {
+    text-decoration: underline;
+}
+
+/* ===== ERROR MESSAGE ===== */
+.auth-error {
+    background: rgba(255, 107, 107, 0.1);
+    border: 1px solid #ff6b6b;
+    color: #ff6b6b;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 10px;
+    text-align: center;
+}

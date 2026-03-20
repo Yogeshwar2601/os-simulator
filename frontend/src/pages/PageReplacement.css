@@ -1,0 +1,199 @@
+/* ============================= */
+/* CONTAINER STYLING */
+/* ============================= */
+
+.page-replacement-container {
+    padding: 30px;
+    font-family: "Segoe UI", sans-serif;
+    background: #f4f6f9;
+    min-height: 100vh;
+}
+
+/* ============================= */
+/* INPUT SECTION */
+/* ============================= */
+
+.input-section {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.input-section input,
+.input-section select,
+.input-section button {
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.input-section input:focus,
+.input-section select:focus {
+    outline: none;
+    border-color: #4a90e2;
+}
+
+.input-section button {
+    background-color: #4a90e2;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+.input-section button:hover {
+    background-color: #357abd;
+    transform: translateY(-1px);
+}
+
+/* ============================= */
+/* TABLE STYLING */
+/* ============================= */
+
+.frame-table {
+    border-collapse: collapse;
+    margin-top: 20px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.frame-table th,
+.frame-table td {
+    border: 1px solid #444;
+    padding: 10px;
+    text-align: center;
+    min-width: 45px;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+/* Header styling */
+.frame-table th {
+    background-color: #222;
+    color: white;
+    font-weight: 500;
+}
+
+/* ============================= */
+/* PAGE STATES */
+/* ============================= */
+
+/* Page Fault Animation */
+.page-fault {
+    background-color: #ff6b6b !important;
+    color: white;
+    font-weight: bold;
+    animation: faultFlash 0.4s ease-in-out;
+}
+
+/* Page Hit */
+.page-hit {
+    background-color: #4caf50 !important;
+    color: white;
+    font-weight: bold;
+}
+
+
+/* ============================= */
+/* ANIMATIONS */
+/* ============================= */
+
+@keyframes faultFlash {
+    0% {
+        transform: scale(1.3);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes shake {
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-4px);
+    }
+
+    50% {
+        transform: translateX(4px);
+    }
+
+    75% {
+        transform: translateX(-4px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================= */
+/* FAULT COUNTER */
+/* ============================= */
+
+h3 {
+    margin-top: 20px;
+    font-weight: 600;
+    color: #333;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* ============================= */
+/* OPTIONAL LEGEND (if added) */
+/* ============================= */
+
+.legend {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+    font-size: 14px;
+}
+
+.legend span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.legend .box {
+    width: 15px;
+    height: 15px;
+    border-radius: 3px;
+}
+
+.chart-box {
+    width: 100%;
+    max-width: 500px;
+    height: 300px;
+    margin: 20px auto;
+    padding: 16px;
+    background: #0f172a;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.error-box {
+    background: #2a0f0f;
+    color: #ff4d4f;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin: 10px 0;
+    border-left: 4px solid #ff4d4f;
+    font-size: 14px;
+}
