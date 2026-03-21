@@ -9,7 +9,9 @@ require("dotenv").config();
 
 const app = express();
 
-app.use(cors());
+app.use(cors({
+    origin: "https://os-simulator-dv0zcxoy1-yogeshwars-projects-79f9a555.vercel.app"
+}));
 app.use(express.json());
 app.use("/api/auth", authRoutes);
 app.get("/api/dashboard", authMiddleware, (req, res) => {
