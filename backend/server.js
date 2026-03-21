@@ -16,14 +16,14 @@ app.use(cors({
 app.options("*", cors());
 app.use(express.json());
 app.use(" https://os-simulator-dccbwxwoj-yogeshwars-projects-79f9a555.vercel.app/api/auth", authRoutes);
-app.get("/api/dashboard", authMiddleware, (req, res) => {
+app.get(" https://os-simulator-dccbwxwoj-yogeshwars-projects-79f9a555.vercel.app/api/dashboard", authMiddleware, (req, res) => {
    res.json({
       message: "Welcome to dashboard",
       userId: req.user.id
    });
 });
 
-app.get("/", (req, res) => {
+app.get(" https://os-simulator-dccbwxwoj-yogeshwars-projects-79f9a555.vercel.app/", (req, res) => {
   res.send("OS Simulator API Running");
 });
 
