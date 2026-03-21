@@ -13,6 +13,7 @@ app.use(cors({
      origin: true,
   credentials: true
 }));
+app.options("*", cors());
 app.use(express.json());
 app.use("/api/auth", authRoutes);
 app.get("/api/dashboard", authMiddleware, (req, res) => {
