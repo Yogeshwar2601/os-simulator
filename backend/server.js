@@ -15,7 +15,7 @@ app.use(cors({
 }));
 app.options("*", cors());
 app.use(express.json());
-app.use("/api/auth", authRoutes);
+app.use(" https://os-simulator-dccbwxwoj-yogeshwars-projects-79f9a555.vercel.app/api/auth", authRoutes);
 app.get("/api/dashboard", authMiddleware, (req, res) => {
    res.json({
       message: "Welcome to dashboard",
